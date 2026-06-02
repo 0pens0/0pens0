@@ -73,5 +73,3 @@ I work at the intersection of AI, cloud infrastructure, and developer experience
 ---
 
 *Building the future of cloud-native infrastructure and AI-powered operations.* 🚀
-
-<!-- Profile README -->

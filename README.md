@@ -1,15 +1,15 @@
 # Hi, I'm Oren Penso 👋
 
-Global Field CTO in the Tanzu division at VMware by Broadcom, specializing in cybersecurity and cloud-native technology.
+CTO, AI & Security, VMware Tanzu (Broadcom), working on application security and governed agentic AI.
 
-I work at the intersection of AI, cloud infrastructure, and developer experience, building tools and platforms that help teams deploy, manage, and scale applications more effectively.
+I build and advise on systems that let regulated enterprises use AI agents while keeping security controls and human decisions in place.
 
 ## About Me
 
-- 🎯 **Global Field CTO at VMware Tanzu (Broadcom)**: Leading technical strategy and innovation in cloud-native platforms and cybersecurity
-- 🔒 **Former Field CISO**: Previously developed Go-to-Market strategies that enhanced market presence
+- 🎯 **CTO, AI & Security, VMware Tanzu (Broadcom)**: Advising enterprises on application security, software supply chains and governed agentic AI
+- 🔒 **Former CISO advisor at VMware, and Senior Product Line Manager for Kubernetes Security**: CNAPP strategy and eBPF runtime security
 - ☁️ **Cloud-Native Expert**: Deep expertise in Kubernetes, Cloud Foundry, BOSH, and Tanzu platforms
-- 🤖 **AI & MCP Enthusiast**: Building AI-powered tools using Model Context Protocol (MCP) for infrastructure management
+- 🤖 **ADLC and Defense Factory**: Building an Agentic Development Life Cycle with evidence checks and human approval gates, and applying a shared AI platform to security teams' work
 - 📍 **Location**: London, UK
 - ✍️ **Writer**: Sharing insights on cloud infrastructure, cybersecurity, and AI at [penso.io](https://penso.io)
 

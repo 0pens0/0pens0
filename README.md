@@ -1,12 +1,12 @@
 # Hi, I'm Oren Penso 👋
 
-CTO, AI & Security, VMware Tanzu (Broadcom), working on application security and governed agentic AI.
+CTO, AI & Security, Broadcom (VMware Tanzu), working on application security and governed agentic AI.
 
 I build and advise on systems that let regulated enterprises use AI agents while keeping security controls and human decisions in place.
 
 ## About Me
 
-- 🎯 **CTO, AI & Security, VMware Tanzu (Broadcom)**: Advising enterprises on application security, software supply chains and governed agentic AI
+- 🎯 **CTO, AI & Security, Broadcom (VMware Tanzu)**: Advising enterprises on application security, software supply chains and governed agentic AI
 - 🔒 **Former CISO advisor at VMware, and Senior Product Line Manager for Kubernetes Security**: CNAPP strategy and eBPF runtime security
 - ☁️ **Cloud-Native Expert**: Deep expertise in Kubernetes, Cloud Foundry, BOSH, and Tanzu platforms
 - 🤖 **ADLC and Defense Factory**: Building an Agentic Development Life Cycle with evidence checks and human approval gates, and applying a shared AI platform to security teams' work
